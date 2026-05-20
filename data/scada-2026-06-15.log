@@ -1,0 +1,35 @@
+2026-06-15 08:00:03 INFO  SCADA.CORE supervisor started, polling 142 tags
+2026-06-15 08:00:09 INFO  PLC.LINE1 system startup complete
+2026-06-15 08:03:11 ERROR PLC.VALVE2 actuator feedback mismatch
+2026-06-15 08:07:55 WARN  PLC.TANK4.Level reading near upper limit
+2026-06-15 08:12:20 INFO  NET.GATEWAY1 modbus link established
+2026-06-15 08:21:47 ERROR NET.GATEWAY1 modbus timeout on register 40012
+2026-06-15 08:30:02 INFO  SCADA.HMI3 operator login: kjartan
+2026-06-15 08:45:02 ERROR PLC.TANK4.Level sensor out of range
+2026-06-15 08:52:36 WARN  PLC.MOTOR7 temperature rising
+2026-06-15 09:02:33 ERROR SCADA.HMI3 screen refresh failed
+2026-06-15 09:10:00 INFO  PLC.PUMP3.Pressure nominal 4.2 bar
+2026-06-15 09:14:01 ERROR PLC.PUMP3.Pressure sensor read timeout
+2026-06-15 09:14:02 ERROR PLC.PUMP3.Pressure sensor read timeout
+2026-06-15 09:14:03 ERROR PLC.PUMP3.Pressure sensor read timeout
+2026-06-15 09:14:04 ERROR PLC.PUMP3.Pressure sensor read timeout
+2026-06-15 09:14:05 ERROR PLC.PUMP3.Pressure sensor read timeout
+2026-06-15 09:14:06 ERROR PLC.PUMP3.Pressure sensor read timeout
+2026-06-15 09:14:07 ERROR PLC.PUMP3.Pressure sensor read timeout
+2026-06-15 09:14:08 ERROR PLC.PUMP3.Pressure sensor read timeout
+2026-06-15 09:14:09 ERROR PLC.PUMP3.Pressure sensor read timeout
+2026-06-15 09:18:44 INFO  PLC.PUMP3.Pressure recovered, 4.1 bar
+2026-06-15 09:30:18 ERROR PLC.MOTOR7 overcurrent trip
+2026-06-15 09:41:11 WARN  NET.GATEWAY2 latency high
+2026-06-15 09:48:55 ERROR NET.GATEWAY2 lost heartbeat
+2026-06-15 10:05:12 ERROR PLC.FLOW5.Rate calibration drift detected
+2026-06-15 10:14:30 INFO  SCADA.CORE nightly archive ok
+2026-06-15 10:22:40 ERROR DB.HISTORIAN write queue full
+2026-06-15 10:38:09 WARN  PLC.TEMP9.Reactor approaching setpoint
+2026-06-15 10:51:09 ERROR PLC.TEMP9.Reactor thermocouple fault
+2026-06-15 11:14:27 ERROR AUTH.OPERATOR badge reader offline
+2026-06-15 11:25:00 INFO  SCADA.HMI3 operator logout: kjartan
+2026-06-15 11:33:50 ERROR PLC.CONVEYOR1 belt speed underrun
+2026-06-15 11:47:18 WARN  DB.HISTORIAN disk usage 78%
+2026-06-15 12:01:15 ERROR NET.SWITCH4 port 7 link down
+2026-06-15 12:10:42 INFO  SCADA.CORE shift handover complete
